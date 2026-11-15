@@ -24,6 +24,11 @@ async function createGameDbPool(): Promise<mysql.Pool> {
 		password,
 		database,
 		connectionLimit: 5,
+		connectTimeout: 5000,
+		enableKeepAlive: true,
+		keepAliveInitialDelay: 10000,
+		maxIdle: 2,
+		idleTimeout: 60000,
 	})
 }
 
