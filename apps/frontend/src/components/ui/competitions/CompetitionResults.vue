@@ -85,7 +85,7 @@ const messages = defineMessages({
 	display: grid;
 	grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
 	gap: 1.5rem;
-	align-items: end;
+	align-items: start;
 
 	@media (max-width: 767.98px) {
 		grid-template-columns: minmax(0, 1fr);
