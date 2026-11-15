@@ -106,7 +106,7 @@ pub struct RegisterAccountResponse {
 /// Labrinth role for a Vanilla Tyme rank. The rank itself is only displayed.
 fn role_for_rank(rank: &str) -> Role {
     match rank {
-        "developer" => Role::Admin,
+        "dev" | "developer" => Role::Admin,
         "admin" | "moderator" => Role::Moderator,
         _ => Role::Developer,
     }
