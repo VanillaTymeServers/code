@@ -1,21 +1,15 @@
 <template>
 	<ShieldUserIcon
-		v-if="role === 'admin'"
+		v-if="role === 'admin' || role === 'moderator'"
 		v-tooltip="formatMessage(messages.modrinthTeamLabel)"
 		role="img"
-		class="size-4 shrink-0 !text-green"
-	/>
-	<ScaleIcon
-		v-else-if="role === 'moderator'"
-		v-tooltip="formatMessage(messages.moderatorLabel)"
-		role="img"
-		class="size-4 shrink-0 !text-orange"
+		class="size-4 shrink-0 !text-blue"
 	/>
 </template>
 
 <script setup lang="ts">
 import type { Labrinth } from '@modrinth/api-client'
-import { ScaleIcon, ShieldUserIcon } from '@modrinth/assets'
+import { ShieldUserIcon } from '@modrinth/assets'
 
 import { defineMessages, useVIntl } from '#ui/composables/i18n'
 
@@ -28,11 +22,7 @@ const { formatMessage } = useVIntl()
 const messages = defineMessages({
 	modrinthTeamLabel: {
 		id: 'user.role.staff',
-		defaultMessage: 'Vanilla Tyme Staff',
-	},
-	moderatorLabel: {
-		id: 'user.role.moderator',
-		defaultMessage: 'Content Moderator',
+		defaultMessage: 'Staff Team',
 	},
 })
 </script>

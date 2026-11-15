@@ -3,11 +3,8 @@
 		<template v-if="color"> <span class="circle" /> {{ capitalizeString(type) }}</template>
 
 		<!-- User roles -->
-		<template v-else-if="type === 'admin'">
+		<template v-else-if="type === 'admin' || type === 'moderator'">
 			<ShieldUserIcon aria-hidden="true" /> {{ formatMessage(messages.modrinthTeamLabel) }}
-		</template>
-		<template v-else-if="type === 'moderator'">
-			<ScaleIcon aria-hidden="true" /> {{ formatMessage(messages.moderatorLabel) }}
 		</template>
 		<template v-else-if="type === 'creator'">
 			<BoxIcon aria-hidden="true" /> {{ formatMessage(messages.creatorLabel) }}
@@ -92,7 +89,6 @@ import {
 	GlobeIcon,
 	LinkIcon,
 	LockIcon,
-	ScaleIcon,
 	ShieldAlertIcon,
 	ShieldCheckIcon,
 	ShieldUserIcon,
@@ -136,13 +132,9 @@ const messages = defineMessages({
 		id: 'omorphia.component.badge.label.listed',
 		defaultMessage: 'Public',
 	},
-	moderatorLabel: {
-		id: 'omorphia.component.badge.label.moderator',
-		defaultMessage: 'Moderator',
-	},
 	modrinthTeamLabel: {
 		id: 'omorphia.component.badge.label.staff',
-		defaultMessage: 'Vanilla Tyme Staff',
+		defaultMessage: 'Staff Team',
 	},
 	pendingLabel: {
 		id: 'omorphia.component.badge.label.pending',
@@ -229,7 +221,6 @@ defineProps<{
 	}
 
 	&.type--pending,
-	&.type--moderator,
 	&.type--processing,
 	&.type--scheduled,
 	&.orange {
@@ -237,7 +228,6 @@ defineProps<{
 	}
 
 	&.type--accepted,
-	&.type--admin,
 	&.type--processed,
 	&.type--approved-general,
 	&.type--safe,
@@ -245,6 +235,8 @@ defineProps<{
 		--badge-color: var(--color-green);
 	}
 
+	&.type--admin,
+	&.type--moderator,
 	&.type--creator,
 	&.type--approved,
 	&.blue {

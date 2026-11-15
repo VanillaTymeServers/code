@@ -27,10 +27,9 @@
 				<AutoLink :to="noLinks ? '' : `/user/${members[message.author_id].username}`">
 					{{ members[message.author_id].username }}
 				</AutoLink>
-				<ScaleIcon v-if="members[message.author_id].role === 'moderator'" v-tooltip="'Moderator'" />
 				<ShieldUserIcon
-					v-else-if="members[message.author_id].role === 'admin'"
-					v-tooltip="'Vanilla Tyme Staff'"
+					v-if="['admin', 'moderator'].includes(members[message.author_id].role)"
+					v-tooltip="'Staff Team'"
 				/>
 				<EyeOffIcon
 					v-if="isPrivateMessage"
@@ -379,13 +378,13 @@ a:active + .message__author a,
 	filter: var(--active-filter);
 }
 
-.moderation-color,
-.role-moderator {
+.moderation-color {
 	color: var(--color-orange);
 }
 
-.role-admin {
-	color: var(--color-green);
+.role-admin,
+.role-moderator {
+	color: var(--color-blue);
 }
 
 .reporter-icon {

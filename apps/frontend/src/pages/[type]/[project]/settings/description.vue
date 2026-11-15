@@ -14,11 +14,7 @@
 					</IntlFormatted>
 				</span>
 			</div>
-			<MarkdownEditor
-				v-model="current.description"
-				:disabled="saving || !hasPermission"
-				:on-image-upload="onUploadHandler"
-			/>
+			<MarkdownEditor v-model="current.description" :disabled="saving || !hasPermission" />
 			<ValidationMessage
 				:check="descriptionValidation"
 				:project-field="saved.description"
@@ -56,7 +52,6 @@ import { isAdmin, TeamMemberPermission } from '@modrinth/utils'
 import { computed } from 'vue'
 
 import ValidationMessage from '~/components/ValidationMessage.vue'
-import { useImageUpload } from '~/composables/image-upload.ts'
 import { useProjectNagMessages } from '~/composables/project-nag-validation'
 import { useProjectSaveValidation } from '~/composables/project-save-validation'
 
@@ -125,15 +120,6 @@ async function save() {
 	} catch (error) {
 		saveValidation.capture(error, submittedState)
 	}
-}
-
-async function onUploadHandler(file: File) {
-	const response = await useImageUpload(file, {
-		context: 'project',
-		projectID: project.value.id,
-	})
-
-	return response.url
 }
 </script>
 

@@ -3125,9 +3125,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Public"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderator"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Pending"
   },
@@ -3150,7 +3147,7 @@
     "defaultMessage": "Scheduled"
   },
   "omorphia.component.badge.label.staff": {
-    "defaultMessage": "Vanilla Tyme Staff"
+    "defaultMessage": "Staff Team"
   },
   "omorphia.component.badge.label.under-review": {
     "defaultMessage": "Under review"
@@ -7205,15 +7202,6 @@
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Modrinth Hosting Alpha Tester"
   },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "This user works for Modrinth as a Content Moderator."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Content Moderators on Modrinth review projects, handle reports, and help keep Modrinth safe."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "Content Moderator"
-  },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "This user is going the extra mile to support Modrinth and the creators on the platform."
   },
@@ -7233,16 +7221,13 @@
     "defaultMessage": "Pride Fundraiser Supporter"
   },
   "user.profile.badge.staff.about.1": {
-    "defaultMessage": "This user works for Modrinth."
+    "defaultMessage": "This user is on the Vanilla Tyme staff team."
   },
   "user.profile.badge.staff.name": {
-    "defaultMessage": "Modrinth Team"
-  },
-  "user.role.moderator": {
-    "defaultMessage": "Content Moderator"
+    "defaultMessage": "Staff Team"
   },
   "user.role.staff": {
-    "defaultMessage": "Vanilla Tyme Staff"
+    "defaultMessage": "Staff Team"
   },
   "version.content.name": {
     "defaultMessage": "Name"

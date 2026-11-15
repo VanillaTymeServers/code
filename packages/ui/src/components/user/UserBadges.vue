@@ -17,7 +17,6 @@ import {
 	EarlyResourcepackBadge,
 	EarlyServersBadge,
 	EarlyShadersBadge,
-	ModeratorBadge,
 	PlusBadge,
 	PrideBadge,
 	StaffBadge,
@@ -86,12 +85,12 @@ const BADGES = [
 		icon: StaffBadge,
 		name: defineMessage({
 			id: 'user.profile.badge.staff.name',
-			defaultMessage: 'Modrinth Team',
+			defaultMessage: 'Staff Team',
 		}),
 		about: [
 			defineMessage({
 				id: 'user.profile.badge.staff.about.1',
-				defaultMessage: `This user works for Modrinth.`,
+				defaultMessage: `This user is on the Vanilla Tyme staff team.`,
 			}),
 		],
 		criteria: [
@@ -99,29 +98,6 @@ const BADGES = [
 				type: 'role',
 				role: 'admin',
 			},
-			{
-				type: 'role',
-				role: 'moderator',
-			},
-		],
-	},
-	{
-		icon: ModeratorBadge,
-		name: defineMessage({
-			id: 'user.profile.badge.moderator.name',
-			defaultMessage: 'Content Moderator',
-		}),
-		about: [
-			defineMessage({
-				id: 'user.profile.badge.moderator.about.1',
-				defaultMessage: `This user works for Modrinth as a Content Moderator.`,
-			}),
-			defineMessage({
-				id: 'user.profile.badge.moderator.about.2',
-				defaultMessage: `Content Moderators on Modrinth review projects, handle reports, and help keep Modrinth safe.`,
-			}),
-		],
-		criteria: [
 			{
 				type: 'role',
 				role: 'moderator',
