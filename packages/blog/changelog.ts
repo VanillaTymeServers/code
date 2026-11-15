@@ -11,6 +11,25 @@ export type VersionEntry = {
 
 const VERSIONS: VersionEntry[] = [
 	{
+		date: `2026-11-15T17:00:00Z`,
+		product: 'web',
+		body: `## Weekly competitions
+- New **Competitions** page with every week's podium and how every player placed, season by season.
+- Follow the current week live. Standings update every minute.
+- Results from earlier seasons are there too, going back to the old spreadsheet.
+- The homepage now shows this week's competition and last competition's podium.
+- New **Competition Rules** page, linked from the Rules page.
+
+### Other improvements
+- New Public Areas page for Season 11, with the nether tunnel and distance to each area's portal.
+- Download the Season 10 world map from the Downloads page.
+- The Season 11 Nether Tunnel Design Competition is up on the blog.
+- On pay what you want store packages, you can now choose how much to pay.
+- Player heads now show everyone's real skin instead of Steve.
+- The vote leaderboard now recovers on its own after the game server restarts.
+- Removed the official server list from the vote page.`,
+	},
+	{
 		date: `2026-11-07T17:00:00Z`,
 		product: 'web',
 		body: `## The new Vanilla Tyme website

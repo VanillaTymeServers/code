@@ -292,7 +292,7 @@ const areas: PublicArea[] = [
 		resources: [messages.resourceEndPortal],
 		x: 1524,
 		z: 372,
-		hub: null,
+		hub: { direction: 'east', distance: 195 },
 	},
 	{
 		id: 'desert-mesa',
@@ -307,7 +307,7 @@ const areas: PublicArea[] = [
 		x: 6,
 		y: 88,
 		z: 2686,
-		hub: null,
+		hub: { direction: 'south', distance: 335 },
 	},
 	{
 		id: 'coral-reef',
@@ -317,7 +317,7 @@ const areas: PublicArea[] = [
 		x: 6,
 		y: 88,
 		z: 2686,
-		hub: null,
+		hub: { direction: 'south', distance: 335 },
 	},
 	{
 		id: 'mangrove-swamp',
@@ -327,7 +327,7 @@ const areas: PublicArea[] = [
 		x: 2000,
 		y: 64,
 		z: -2140,
-		hub: null,
+		hub: { direction: 'north', distance: 265 },
 	},
 	{
 		id: 'pale-garden',
@@ -341,7 +341,7 @@ const areas: PublicArea[] = [
 		x: 854,
 		y: 103,
 		z: 17,
-		hub: null,
+		hub: { direction: 'east', distance: 105 },
 	},
 	{
 		id: 'ice-spikes',
@@ -351,7 +351,7 @@ const areas: PublicArea[] = [
 		x: 4470,
 		y: 68,
 		z: -670,
-		hub: null,
+		hub: { direction: 'east', distance: 555 },
 	},
 	{
 		id: 'mushroom-island',
