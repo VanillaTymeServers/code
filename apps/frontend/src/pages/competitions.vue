@@ -88,7 +88,9 @@
 					>
 						<template #title>
 							<div class="flex w-full min-w-0 flex-wrap items-center gap-x-4 gap-y-1 text-left">
-								<span class="min-w-0 flex-1 truncate text-lg font-bold text-contrast">
+								<span
+									class="w-full min-w-0 truncate text-lg font-bold text-contrast md:w-auto md:flex-1"
+								>
 									{{ competition.title }}
 								</span>
 								<span v-if="winner(competition)" class="flex items-center gap-2">

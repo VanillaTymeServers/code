@@ -105,6 +105,12 @@
 							to: '/vote',
 						},
 						{
+							id: 'competitions',
+							label: formatMessage(navMenuMessages.competitions),
+							type: 'link',
+							to: '/competitions',
+						},
+						{
 							id: 'public-areas',
 							label: formatMessage(navMenuMessages.publicAreas),
 							type: 'link',
@@ -128,6 +134,7 @@
 						'!w-auto !rounded-xl !px-2.5',
 						route.name?.startsWith('rules') ||
 						route.name === 'vote' ||
+						route.name === 'competitions' ||
 						route.name === 'downloads' ||
 						route.name === 'public-areas'
 							? '!bg-[var(--color-button-bg-selected)] !text-[var(--color-button-text-selected)] [&>svg]:!text-[var(--color-button-text-selected)]'
@@ -148,6 +155,10 @@
 					<template #vote>
 						<VoteIcon aria-hidden="true" />
 						{{ formatMessage(navMenuMessages.vote) }}
+					</template>
+					<template #competitions>
+						<CrownIcon aria-hidden="true" />
+						{{ formatMessage(navMenuMessages.competitions) }}
 					</template>
 					<template #public-areas>
 						<MapPinIcon aria-hidden="true" />
@@ -490,16 +501,16 @@
 					interaction="none"
 					class="tab !h-auto !rounded-none !px-0"
 					:class="{ 'router-link-exact-active': isBrowseMenuOpen }"
-					:title="formatMessage(navMenuMessages.search)"
-					:aria-label="formatMessage(navMenuMessages.search)"
+					:title="formatMessage(navMenuMessages.discover)"
+					:aria-label="formatMessage(navMenuMessages.discover)"
 					@click="toggleBrowseMenu()"
 				>
 					<template v-if="auth.user">
-						<SearchIcon aria-hidden="true" />
+						<CompassIcon aria-hidden="true" />
 					</template>
 					<template v-else>
-						<SearchIcon aria-hidden="true" class="smaller" />
-						{{ formatMessage(navMenuMessages.search) }}
+						<CompassIcon aria-hidden="true" class="smaller" />
+						{{ formatMessage(navMenuMessages.discover) }}
 					</template>
 				</Button>
 				<template v-if="auth.user">
@@ -579,6 +590,7 @@ import {
 	ChartIcon,
 	CollectionPlusIcon,
 	CompassIcon,
+	CrownIcon,
 	DropdownIcon,
 	EarthSearchIcon,
 	FileSearchCornerIcon,
@@ -599,7 +611,6 @@ import {
 	PlusIcon,
 	ReportIcon,
 	ScaleIcon,
-	SearchIcon,
 	SettingsIcon,
 	ShieldAlertIcon,
 	ShieldUserIcon,
@@ -691,9 +702,9 @@ const navMenuMessages = defineMessages({
 		id: 'layout.nav.home',
 		defaultMessage: 'Home',
 	},
-	search: {
-		id: 'layout.nav.search',
-		defaultMessage: 'Search',
+	discover: {
+		id: 'layout.nav.discover',
+		defaultMessage: 'Discover',
 	},
 	shops: {
 		id: 'layout.nav.shops',
@@ -714,6 +725,10 @@ const navMenuMessages = defineMessages({
 	vote: {
 		id: 'layout.nav.vote',
 		defaultMessage: 'Vote',
+	},
+	competitions: {
+		id: 'layout.nav.competitions',
+		defaultMessage: 'Competitions',
 	},
 	publicAreas: {
 		id: 'layout.nav.public-areas',
@@ -914,6 +929,10 @@ const navRoutes = computed(() => [
 	{
 		label: formatMessage(navMenuMessages.vote),
 		href: '/vote',
+	},
+	{
+		label: formatMessage(navMenuMessages.competitions),
+		href: '/competitions',
 	},
 	{
 		label: formatMessage(navMenuMessages.publicAreas),

@@ -2609,6 +2609,12 @@
   "layout.nav.add-account": {
     "message": "Add account"
   },
+  "layout.nav.competitions": {
+    "message": "Competitions"
+  },
+  "layout.nav.discover": {
+    "message": "Discover"
+  },
   "layout.nav.home": {
     "message": "Home"
   },
@@ -2650,9 +2656,6 @@
   },
   "layout.nav.saved-projects": {
     "message": "Saved projects"
-  },
-  "layout.nav.search": {
-    "message": "Search"
   },
   "layout.nav.shops": {
     "message": "Shops"
