@@ -1469,9 +1469,6 @@
   "omorphia.component.badge.label.failed": {
     "defaultMessage": "Gagal"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderator"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Menunggu"
   },

@@ -3098,9 +3098,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Publique"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Modérateur"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "En attente"
   },
@@ -6818,15 +6815,6 @@
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Testeur Alpha de Modrinth Hosting"
   },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Cet utilisateur travaille pour Modrinth en tant que modérateur de contenu."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Les modérateurs de contenu sur Modrinth examinent les projets, traitent les signalements et aident à maintenir la sécurité de Modrinth."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "Modérateur de contenu"
-  },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "Cet utilisateur s'investit à fond pour soutenir Modrinth et les créateurs sur la plateforme."
   },
@@ -6850,9 +6838,6 @@
   },
   "user.profile.badge.staff.name": {
     "defaultMessage": "Modrinth Team"
-  },
-  "user.role.moderator": {
-    "defaultMessage": "Modérateur de contenu"
   },
   "version.content.name": {
     "defaultMessage": "Nom"

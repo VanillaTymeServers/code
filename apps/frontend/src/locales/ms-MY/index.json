@@ -1625,9 +1625,6 @@
   "layout.nav.saved-projects": {
     "message": "Projek yang disimpan"
   },
-  "layout.nav.search": {
-    "message": "Cari"
-  },
   "modal.shared-instance.open-in-app.managed-by": {
     "message": "Diurus oleh"
   },

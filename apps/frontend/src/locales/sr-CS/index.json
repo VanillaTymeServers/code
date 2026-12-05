@@ -869,9 +869,6 @@
   "layout.nav.home": {
     "message": "Početna"
   },
-  "layout.nav.search": {
-    "message": "Pretraga"
-  },
   "moderation.moderate": {
     "message": "Moderiraj"
   },

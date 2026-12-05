@@ -1169,9 +1169,6 @@
   "omorphia.component.badge.label.failed": {
     "defaultMessage": "Falhou"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderador"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Pendente"
   },

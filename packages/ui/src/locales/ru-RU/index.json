@@ -3032,9 +3032,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Публичный"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Модератор"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "В ожидании"
   },
@@ -6890,15 +6887,6 @@
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Участник альфы Modrinth Hosting"
   },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Этот пользователь работает в Modrinth в роли модератора контента."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Модераторы контента проверяют проекты, обрабатывают жалобы и следят за порядком."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "Модератор контента"
-  },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "Этот пользователь активно поддерживает Modrinth и авторов на платформе."
   },
@@ -6922,9 +6910,6 @@
   },
   "user.profile.badge.staff.name": {
     "defaultMessage": "Команда Modrinth"
-  },
-  "user.role.moderator": {
-    "defaultMessage": "Модератор контента"
   },
   "version.content.name": {
     "defaultMessage": "Название"

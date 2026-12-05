@@ -3098,9 +3098,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Nyilvános"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderátor"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Függőben"
   },
@@ -6971,15 +6968,6 @@
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Modrinth Hosting alfa-tesztelő"
   },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Ez a felhasználó a Modrinthnál tartalommoderátorként dolgozik."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "A Modrinth tartalommoderátorai áttekintik a projekteket, feldolgozzák a bejelentéseket, és hozzájárulnak a Modrinth biztonságának fenntartásához."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "Tartalommoderátor"
-  },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "Ez a felhasználó minden tőle telhetőt megtesz, hogy támogassa a Modrinthot és a platformon tevékenykedő alkotókat."
   },
@@ -7003,9 +6991,6 @@
   },
   "user.profile.badge.staff.name": {
     "defaultMessage": "A Modrinth-csapat"
-  },
-  "user.role.moderator": {
-    "defaultMessage": "Tartalommoderátor"
   },
   "version.content.name": {
     "defaultMessage": "Név"

@@ -2084,9 +2084,6 @@
   "layout.nav.saved-projects": {
     "message": "Gespeicherte Projekte"
   },
-  "layout.nav.search": {
-    "message": "Suche"
-  },
   "layout.nav.switch-account": {
     "message": "Konto wechseln"
   },

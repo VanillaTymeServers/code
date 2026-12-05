@@ -163,7 +163,7 @@
 						<div class="fact-label">{{ formatMessage(messages.stallsAvailable) }}</div>
 					</div>
 					<div class="fact">
-						<div class="fact-value">10</div>
+						<div class="fact-value">12</div>
 						<div class="fact-label">{{ formatMessage(messages.stallsMaxContainers) }}</div>
 					</div>
 				</div>
@@ -373,7 +373,7 @@ const messages = defineMessages({
 	permitsMarty: {
 		id: 'rules.market.permits.marty',
 		defaultMessage:
-			'<strong>Marty the Market Master</strong> sells permits at the permit office located in spawn <highlight>x0 z-116</highlight> for <highlight>2 diamond blocks</highlight> each.',
+			'<strong>Marty the Market Master</strong> sells permits at his temporary spot in spawn <highlight>x-110 z-2</highlight> for <highlight>2 diamond blocks</highlight> each, until his permanent spot is built.',
 	},
 	permitsDisplay: {
 		id: 'rules.market.permits.display',
@@ -425,7 +425,7 @@ const messages = defineMessages({
 	stallsContainerLimit: {
 		id: 'rules.market.stalls.container-limit',
 		defaultMessage:
-			'Each stall may have a maximum of 10 barrels/chests (a double chest counts as 2). You may not add more.',
+			'Each stall may have a maximum of 12 barrels/chests (a double chest counts as 2). You may not add more.',
 	},
 	stallsDecorations: {
 		id: 'rules.market.stalls.decorations',

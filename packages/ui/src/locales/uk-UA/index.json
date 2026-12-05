@@ -3068,9 +3068,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Публічний"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Модератор"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "На розгляді"
   },
@@ -6941,15 +6938,6 @@
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Альфа-тестувальник Modrinth Hosting"
   },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Цей користувач працює на Modrinth як модератор умісту."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Модератори вмісту на Modrinth розглядають проєкти, опрацьовують скарги та допомагають тримати Modrinth у безпеці."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "Упорядник умісту"
-  },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "Цей користувач активно підтримує Modrinth і творців на платформі."
   },
@@ -6973,9 +6961,6 @@
   },
   "user.profile.badge.staff.name": {
     "defaultMessage": "Команда Modrinth"
-  },
-  "user.role.moderator": {
-    "defaultMessage": "Модератор умісту"
   },
   "version.content.name": {
     "defaultMessage": "Назва"

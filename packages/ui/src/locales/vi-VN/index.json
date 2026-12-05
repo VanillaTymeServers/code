@@ -2285,9 +2285,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Công khai"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Kiểm duyệt viên"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Đang chờ"
   },
@@ -4921,15 +4918,6 @@
   },
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Người thử nghiệm Modrinth Hosting"
-  },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Người dùng này làm cho bên kiểm duyệt nội dung Modrinth."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Những người kiểm duyệt nội dung trên Modrinth xem xét các dự án, xử lý báo cáo và giúp giữ cho Modrinth an toàn."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "Thành viên bên kiểm duyệt nội dung"
   },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "Người dùng này đang đóng góp và hỗ trợ cho Modrinth và Nhà sáng tạo trên nên tảng."

@@ -1064,9 +1064,6 @@
   "omorphia.component.badge.label.failed": {
     "defaultMessage": "Nabigo"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderator"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Nakabinbin"
   },

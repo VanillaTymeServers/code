@@ -1640,9 +1640,6 @@
   "omorphia.component.badge.label.failed": {
     "defaultMessage": "فشل"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "مشرف"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "قيد الانتظار"
   },

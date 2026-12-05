@@ -1721,9 +1721,6 @@
   "layout.nav.saved-projects": {
     "message": "Projetos Salvos"
   },
-  "layout.nav.search": {
-    "message": "Pesquisar"
-  },
   "moderation.moderate": {
     "message": "Moderar"
   },

@@ -3101,9 +3101,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Javan"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderator"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Na čekanju"
   },
@@ -6280,15 +6277,6 @@
   },
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Alfa tester hostinga Modrinth"
-  },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Ovaj koristnik radi za Modrinth kao moderator sadržaja."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Moderatori sadržaja na Modrinthu pregledaju projekate, obrađuju izveštaje, i pomože u održavanju bezbednosti Modrintha."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "Moderator sadržaja"
   },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "Ovaj korisnik se posebno trudi da podrži Modrinth i kreatore na platformi."

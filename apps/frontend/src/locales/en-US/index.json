@@ -5295,7 +5295,7 @@
     "message": "Every shop/stall member must buy and display their own Market Permit, visible in the stall/shop immediately after claiming."
   },
   "rules.market.permits.marty": {
-    "message": "<strong>Marty the Market Master</strong> sells permits at the permit office located in spawn <highlight>x0 z-116</highlight> for <highlight>2 diamond blocks</highlight> each."
+    "message": "<strong>Marty the Market Master</strong> sells permits at his temporary spot in spawn <highlight>x-110 z-2</highlight> for <highlight>2 diamond blocks</highlight> each, until his permanent spot is built."
   },
   "rules.market.permits.no-giving": {
     "message": "You may not give away or sell your permit to any player."
@@ -5385,7 +5385,7 @@
     "message": "To claim a stall, replace the vacant sign with your in-game name and the date you claimed. You must obtain a Market Permit first and display it immediately. If none are open, you'll have to wait — availability isn't guaranteed."
   },
   "rules.market.stalls.container-limit": {
-    "message": "Each stall may have a maximum of 10 barrels/chests (a double chest counts as 2). You may not add more."
+    "message": "Each stall may have a maximum of 12 barrels/chests (a double chest counts as 2). You may not add more."
   },
   "rules.market.stalls.decorations": {
     "message": "You may add signs, banners, and up to 3 decorative player heads to promote your stall. Decorations must be attached to the stall."

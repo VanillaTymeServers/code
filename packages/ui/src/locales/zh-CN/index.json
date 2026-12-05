@@ -3116,9 +3116,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "公开"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "管理员"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "待确认"
   },
@@ -6989,15 +6986,6 @@
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "托管服务内测用户"
   },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "该用户任职于 Modrinth，担任内容审核员。"
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Modrinth 的内容审核员负责审核各类项目、处理用户举报，维护平台安全环境。"
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "内容审核员"
-  },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "该用户尽心尽力支持 Modrinth 平台与站内创作者。"
   },
@@ -7021,9 +7009,6 @@
   },
   "user.profile.badge.staff.name": {
     "defaultMessage": "Modrinth 团队"
-  },
-  "user.role.moderator": {
-    "defaultMessage": "内容审核员"
   },
   "version.content.name": {
     "defaultMessage": "名称"

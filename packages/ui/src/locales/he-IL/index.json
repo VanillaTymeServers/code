@@ -674,9 +674,6 @@
   "omorphia.component.badge.label.failed": {
     "defaultMessage": "נכשל"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "מפקח"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "בהמתנה"
   },

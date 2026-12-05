@@ -1730,9 +1730,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Public"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderator"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "În așteptare"
   },

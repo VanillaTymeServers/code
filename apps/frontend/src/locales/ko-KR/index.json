@@ -2084,9 +2084,6 @@
   "layout.nav.saved-projects": {
     "message": "저장한 프로젝트"
   },
-  "layout.nav.search": {
-    "message": "검색"
-  },
   "layout.nav.switch-account": {
     "message": "계정 변경"
   },

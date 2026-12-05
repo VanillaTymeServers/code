@@ -1997,9 +1997,6 @@
   "layout.nav.saved-projects": {
     "message": "保存されたプロジェクト"
   },
-  "layout.nav.search": {
-    "message": "検索"
-  },
   "layout.nav.switch-account": {
     "message": "アカウント切り替え"
   },

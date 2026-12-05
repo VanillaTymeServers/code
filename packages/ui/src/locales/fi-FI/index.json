@@ -1046,9 +1046,6 @@
   "omorphia.component.badge.label.draft": {
     "defaultMessage": "Luonnos"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderaattori"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Odottaa"
   },

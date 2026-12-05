@@ -3116,9 +3116,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "公開"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "管理員"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "待處理"
   },
@@ -6989,15 +6986,6 @@
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Modrinth Hosting Alpha 測試者"
   },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "這個使用者在 Modrinth 擔任內容管理員。"
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Modrinth 的內容管理員負責審查專案、處理檢舉，並維護 Modrinth 平臺的安全。"
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "內容管理員"
-  },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "這個使用者盡其所能支持了 Modrinth 以及平臺上的創作者。"
   },
@@ -7021,9 +7009,6 @@
   },
   "user.profile.badge.staff.name": {
     "defaultMessage": "Modrinth 團隊"
-  },
-  "user.role.moderator": {
-    "defaultMessage": "內容管理員"
   },
   "version.content.name": {
     "defaultMessage": "名稱"

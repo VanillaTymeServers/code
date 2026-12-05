@@ -2987,9 +2987,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "공개"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "관리자"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "대기중"
   },
@@ -6412,15 +6409,6 @@
   },
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "초기 Modrinth 호스팅 테스터"
-  },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "이 사용자는 Modrinth에서 콘텐츠 중재자로 일하고 있습니다."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Modrinth의 콘텐츠 모더레이터는 프로젝트를 검토하고, 신고를 처리하며, Modrinth를 안전하게 유지하도록 돕습니다."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "콘텐츠 중재자"
   },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "이 사용자는 Modrinth와 플랫폼의 크리에이터들을 지원하기 위해 아낌없는 노력을 기울이고 있습니다."

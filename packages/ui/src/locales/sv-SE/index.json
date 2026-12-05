@@ -2945,9 +2945,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Offentlig"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderator"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Väntar"
   },
@@ -6464,12 +6461,6 @@
   "user.profile.badge.downloads.name": {
     "defaultMessage": "{download_sum} nedladdningar"
   },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Den här användaren arbetar för Modrinth som en innehållsmoderator."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "Innehållsmoderator"
-  },
   "user.profile.badge.plus.link": {
     "defaultMessage": "Klicka för att läsa mer om hur du kan bli en medlem."
   },
@@ -6490,9 +6481,6 @@
   },
   "user.profile.badge.staff.name": {
     "defaultMessage": "Modrinth-team"
-  },
-  "user.role.moderator": {
-    "defaultMessage": "Innehållsmoderator"
   },
   "version.content.name": {
     "defaultMessage": "Namn"

@@ -3074,9 +3074,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "公開"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "モデレーター"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "保留中"
   },
@@ -6079,9 +6076,6 @@
   },
   "user.profile.badge.downloads.name": {
     "defaultMessage": "{download_sum} Downloads"
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "コンテンツモデレーター"
   },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "Modrinthとクリエイターに特別なサポートを贈っています！"

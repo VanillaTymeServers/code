@@ -3113,9 +3113,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Herkese Açık"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderatör"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Beklemede"
   },
@@ -6836,15 +6833,6 @@
   "user.profile.badge.hosting-alpha.name": {
     "defaultMessage": "Modrinth Barındırma Alfa Testi"
   },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Bu kullanıcı, Modrinth için içerik moderatörü olarak çalışmaktadır."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Modrinth'daki içerik denetleyicileri, projeleri inceler, raporları işler ve Modrinth'in güvenliğini sağlamaya yardımcı olur."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "İçerik Moderatörü"
-  },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "Bu kullanıcı, Modrinth ve platformdaki yaratıcıları desteklemek için elinden geleni yapmaktadır."
   },
@@ -6868,9 +6856,6 @@
   },
   "user.profile.badge.staff.name": {
     "defaultMessage": "Modrinth Ekibi"
-  },
-  "user.role.moderator": {
-    "defaultMessage": "İçerik Moderatörü"
   },
   "version.content.name": {
     "defaultMessage": "İsim"

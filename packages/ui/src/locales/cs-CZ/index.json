@@ -2774,9 +2774,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Veřejný"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Moderátor"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Čekající"
   },
@@ -5065,15 +5062,6 @@
   },
   "user.profile.badge.downloads.name": {
     "defaultMessage": "{download_sum} Stažení"
-  },
-  "user.profile.badge.moderator.about.1": {
-    "defaultMessage": "Tento uživatel pracuje jako moderátor obsahu pro Modrinth."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Moderátoři obsahu na Modrinthu kontrolují projekty, řeší nahlášení a pomáhají udržovat Modrinth bezpečný."
-  },
-  "user.profile.badge.moderator.name": {
-    "defaultMessage": "Moderátor obsahu"
   },
   "user.profile.badge.plus.name": {
     "defaultMessage": "Člen Modrinth+"

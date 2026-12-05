@@ -2240,9 +2240,6 @@
   "omorphia.component.badge.label.listed": {
     "defaultMessage": "Awam"
   },
-  "omorphia.component.badge.label.moderator": {
-    "defaultMessage": "Penyederhana"
-  },
   "omorphia.component.badge.label.pending": {
     "defaultMessage": "Menunggu"
   },
@@ -4900,9 +4897,6 @@
   },
   "user.profile.badge.hosting-alpha.about.1": {
     "defaultMessage": "Pengguna ini telah menyertai ujian alfa tertutup Modrinth Hosting sebelum kami melancarkan Modrinth Hosting Beta pada November 2024."
-  },
-  "user.profile.badge.moderator.about.2": {
-    "defaultMessage": "Penyederhana Kandungan di Modrinth menyemak projek, mengendalikan laporan dan membantu memastikan Modrinth selamat."
   },
   "user.profile.badge.plus.about.1": {
     "defaultMessage": "Pengguna ini berusaha keras untuk menyokong Modrinth dan para pencipta pada platform ini."

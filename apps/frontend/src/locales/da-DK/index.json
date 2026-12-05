@@ -1361,9 +1361,6 @@
   "layout.nav.saved-projects": {
     "message": "Gemte projekter"
   },
-  "layout.nav.search": {
-    "message": "Søg"
-  },
   "layout.publish.email-verification-required.title": {
     "message": "E-mailbekræftelse påkrævet"
   },

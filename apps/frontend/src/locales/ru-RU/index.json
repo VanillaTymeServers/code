@@ -2078,9 +2078,6 @@
   "layout.nav.saved-projects": {
     "message": "Сохранённые проекты"
   },
-  "layout.nav.search": {
-    "message": "Поиск"
-  },
   "layout.nav.switch-account": {
     "message": "Сменить аккаунт"
   },
