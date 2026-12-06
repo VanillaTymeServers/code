@@ -365,7 +365,7 @@ const areas: PublicArea[] = [
 		x: 7733,
 		y: 64,
 		z: -1550,
-		hub: null,
+		hub: { direction: 'east', distance: 965 },
 	},
 ]
 
