@@ -1157,4 +1157,5 @@ const joinSteps = [
 	color: #3a1f0b;
 	background: #c27a43;
 	border-color: #e09b62;
-}</style>
+}
+</style>

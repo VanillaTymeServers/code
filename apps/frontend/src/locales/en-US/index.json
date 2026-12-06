@@ -2420,6 +2420,9 @@
   "landing.heading.a-minecraft-server-for.friends": {
     "message": "friends"
   },
+  "landing.heading.a-minecraft-server-for.gift-givers": {
+    "message": "gift-givers"
+  },
   "landing.heading.a-minecraft-server-for.redstoners": {
     "message": "redstoners"
   },
@@ -2533,6 +2536,9 @@
   },
   "layout.footer.developer-mode-deactivated.title": {
     "message": "Developer mode deactivated"
+  },
+  "layout.footer.festive-toggle": {
+    "message": "Christmas decorations"
   },
   "layout.footer.legal": {
     "message": "Legal"

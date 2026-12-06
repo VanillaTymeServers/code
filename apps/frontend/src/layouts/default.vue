@@ -1674,7 +1674,28 @@ html.festive {
 	}
 }
 
-html.festive :is(.card, .universal-card, .card-shadow.rounded-2xl, .rounded-2xl.bg-bg-raised:has(> button.button-animation), .project-card-container, .home-card, .join-panel, .live-card):not(:is(.card, .universal-card, .card-shadow, .project-card-container, .home-card, .join-panel, .live-card) *) {
+html.festive
+	:is(
+		.card,
+		.universal-card,
+		.card-shadow.rounded-2xl,
+		.rounded-2xl.bg-bg-raised:has(> button.button-animation),
+		.project-card-container,
+		.home-card,
+		.join-panel,
+		.live-card
+	):not(
+		:is(
+				.card,
+				.universal-card,
+				.card-shadow,
+				.project-card-container,
+				.home-card,
+				.join-panel,
+				.live-card
+			)
+			*
+	) {
 	position: relative;
 
 	&::before,
@@ -1705,11 +1726,23 @@ html.festive .modal-container > .modal-body {
 	overflow: visible;
 }
 
-html.festive .group\/input:is(:has(path[d^='m21 21-6-6']), :has(path[d^='M21 21L15 15']), :has(input[type='search']), :has(input[inputmode='search'])) {
+html.festive
+	.group\/input:is(
+		:has(path[d^='m21 21-6-6']),
+		:has(path[d^='M21 21L15 15']),
+		:has(input[type='search']),
+		:has(input[inputmode='search'])
+	) {
 	position: relative;
 }
 
-html.festive .group\/input:is(:has(path[d^='m21 21-6-6']), :has(path[d^='M21 21L15 15']), :has(input[type='search']), :has(input[inputmode='search'])),
+html.festive
+	.group\/input:is(
+		:has(path[d^='m21 21-6-6']),
+		:has(path[d^='M21 21L15 15']),
+		:has(input[type='search']),
+		:has(input[inputmode='search'])
+	),
 html.festive .modal-container > .modal-body {
 	border-color: rgba(170, 205, 255, 0.35);
 
@@ -1726,7 +1759,13 @@ html.festive .modal-container > .modal-body {
 		right: 12px;
 		z-index: 1;
 		height: 13px;
-		mask-image: linear-gradient(to right, transparent, #000 18px, #000 calc(100% - 18px), transparent);
+		mask-image: linear-gradient(
+			to right,
+			transparent,
+			#000 18px,
+			#000 calc(100% - 18px),
+			transparent
+		);
 		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='13'%3E%3Cpath d='M0 6C6 6 10 6 18 6C26 6 30 3 40 3C50 3 54 7 64 7C70 7 74 5 82 5C92 5 96 8 104 8C112 8 118 2 130 2C142 2 146 6 156 6C164 6 170 4 180 5C188 6 194 6 200 6L200 10L150 10Q148 13 146 10L60 10Q59 12 58 10L0 10Z' fill='%23eef4ff'/%3E%3C/svg%3E");
 		background-repeat: round no-repeat;
 		background-size: 200px 13px;
@@ -1741,7 +1780,12 @@ html.festive .modal-container > .modal-body {
 
 html.festive
 	.accordion-content
-	.group\/input:is(:has(path[d^='m21 21-6-6']), :has(path[d^='M21 21L15 15']), :has(input[type='search']), :has(input[inputmode='search'])) {
+	.group\/input:is(
+		:has(path[d^='m21 21-6-6']),
+		:has(path[d^='M21 21L15 15']),
+		:has(input[type='search']),
+		:has(input[inputmode='search'])
+	) {
 	margin-top: 14px;
 }
 
@@ -1791,7 +1835,13 @@ html.festive .festive-snow-lumps {
 	z-index: 1;
 	height: 13px;
 	pointer-events: none;
-	mask-image: linear-gradient(to right, transparent, #000 18px, #000 calc(100% - 18px), transparent);
+	mask-image: linear-gradient(
+		to right,
+		transparent,
+		#000 18px,
+		#000 calc(100% - 18px),
+		transparent
+	);
 	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='13'%3E%3Cpath d='M0 6C6 6 10 6 18 6C26 6 30 3 40 3C50 3 54 7 64 7C70 7 74 5 82 5C92 5 96 8 104 8C112 8 118 2 130 2C142 2 146 6 156 6C164 6 170 4 180 5C188 6 194 6 200 6L200 10L150 10Q148 13 146 10L60 10Q59 12 58 10L0 10Z' fill='%23eef4ff'/%3E%3C/svg%3E");
 	background-repeat: round no-repeat;
 	background-size: 200px 13px;
@@ -1808,7 +1858,28 @@ html.festive .main-header-strong {
 }
 
 @media (prefers-reduced-motion: reduce) {
-	html.festive :is(.card, .universal-card, .card-shadow.rounded-2xl, .rounded-2xl.bg-bg-raised:has(> button.button-animation), .project-card-container, .home-card, .join-panel, .live-card):not(:is(.card, .universal-card, .card-shadow, .project-card-container, .home-card, .join-panel, .live-card) *)::after {
+	html.festive
+		:is(
+			.card,
+			.universal-card,
+			.card-shadow.rounded-2xl,
+			.rounded-2xl.bg-bg-raised:has(> button.button-animation),
+			.project-card-container,
+			.home-card,
+			.join-panel,
+			.live-card
+		):not(
+			:is(
+					.card,
+					.universal-card,
+					.card-shadow,
+					.project-card-container,
+					.home-card,
+					.join-panel,
+					.live-card
+				)
+				*
+		)::after {
 		animation: none;
 	}
 }
