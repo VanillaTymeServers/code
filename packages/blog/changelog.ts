@@ -11,6 +11,14 @@ export type VersionEntry = {
 
 const VERSIONS: VersionEntry[] = [
 	{
+		date: `2026-12-06T22:00:00Z`,
+		product: 'web',
+		body: `## Website notifications in game
+- When you join the server, you'll see how many website notifications you have unread, with the newest one and a link to open it.
+- New notifications pop up in chat while you're playing, like your shop being approved or staff messaging you about it.
+- Staff now get alerts in game for new shop submissions, replies and reports, so reviews should be quicker.`,
+	},
+	{
 		date: `2026-12-06T17:00:00Z`,
 		product: 'web',
 		body: `## Christmas on the website
