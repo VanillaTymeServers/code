@@ -1,6 +1,6 @@
 <script setup lang="ts">
-import { DiscordIcon, GithubIcon, ToggleRightIcon } from '@modrinth/assets'
-import { Button, ButtonLink } from '@modrinth/ui'
+import { DiscordIcon, GithubIcon, SnowflakeIcon, ToggleRightIcon } from '@modrinth/assets'
+import { Button, ButtonLink, Toggle } from '@modrinth/ui'
 import {
 	AutoLink,
 	defineMessage,
@@ -13,13 +13,20 @@ import {
 import { commonSettingsMessages } from '@modrinth/ui/src/utils/common-messages.js'
 
 import TextLogo from '~/components/brand/TextLogo.vue'
+import { useFestive } from '~/composables/festive'
 
 const flags = useFeatureFlags()
 const { formatMessage } = useVIntl()
 const { addNotification } = injectNotificationManager()
 const config = useRuntimeConfig()
 
+const { inSeason: festiveSeason, enabled: festiveEnabled } = useFestive()
+
 const messages = defineMessages({
+	festiveToggle: {
+		id: 'layout.footer.festive-toggle',
+		defaultMessage: 'Christmas decorations',
+	},
 	siteInformation: {
 		id: 'layout.footer.site-information',
 		defaultMessage: 'Vanilla Tyme information',
@@ -265,6 +272,18 @@ function developerModeIncrement() {
 							</IntlFormatted>
 						</p>
 						<p class="m-0">{{ formatMessage(messages.copyright, { year: buildYear }) }}</p>
+						<label
+							v-if="festiveSeason"
+							v-tooltip="formatMessage(messages.festiveToggle)"
+							class="flex w-fit cursor-pointer items-center gap-1.5"
+						>
+							<SnowflakeIcon aria-hidden="true" class="h-4 w-4" />
+							<Toggle
+								v-model="festiveEnabled"
+								small
+								:aria-label="formatMessage(messages.festiveToggle)"
+							/>
+						</label>
 					</div>
 				</div>
 				<div class="mt-4 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:contents">

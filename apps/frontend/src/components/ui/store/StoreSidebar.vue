@@ -1,6 +1,6 @@
 <template>
 	<div class="flex flex-col">
-		<template v-for="module in modules ?? []" :key="module.id">
+		<template v-for="module in (modules ?? []).filter((module) => module.data)" :key="module.id">
 			<div v-if="module.type === 'payment_goal'" class="card flex-card flex flex-col gap-3">
 				<h2 class="m-0 text-lg">{{ module.data.header }}</h2>
 				<ProgressBar

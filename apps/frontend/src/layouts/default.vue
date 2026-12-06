@@ -19,6 +19,7 @@
 			class="pride-backdrop pointer-events-none absolute inset-0 z-[-1]"
 			:class="{ shown: showPrideBackdrop }"
 		></div>
+		<SnowFall v-if="festive" />
 		<div class="pointer-events-none absolute inset-0 z-50">
 			<div
 				class="over-the-top-random-animation"
@@ -648,6 +649,7 @@ import CollectionCreateModal from '~/components/ui/create/CollectionCreateModal.
 import OrganizationCreateModal from '~/components/ui/create/OrganizationCreateModal.vue'
 import ProjectCreateModal from '~/components/ui/create/ProjectCreateModal.vue'
 import ModrinthFooter from '~/components/ui/ModrinthFooter.vue'
+import SnowFall from '~/components/ui/SnowFall.vue'
 import {
 	forgetStoredAccount,
 	switchToSignedOut,
@@ -655,6 +657,7 @@ import {
 	useStoredAccounts,
 } from '~/composables/accounts.ts'
 import { getSignInRouteObj } from '~/composables/auth.ts'
+import { useFestive } from '~/composables/festive'
 import { fetchCurrentSeasonShops } from '~/composables/queries/season'
 import { logout } from '~/composables/user.js'
 import { errors as generatedStateErrors } from '~/generated/state.json'
@@ -663,6 +666,9 @@ import { provideCurrentProjectId } from '~/providers/current-project.ts'
 
 const PRIDE_MONTH = 5
 const showPrideBackdrop = computed(() => new Date().getMonth() === PRIDE_MONTH)
+
+const { enabled: festive } = useFestive()
+useHead({ htmlAttrs: { class: () => (festive.value ? ['festive'] : []) } })
 
 const { formatMessage } = useVIntl()
 const { addNotification } = injectNotificationManager()
@@ -1650,5 +1656,160 @@ function changeTheme() {
 .light-mode .pride-backdrop.shown,
 .light .pride-backdrop.shown {
 	opacity: 0.15;
+}
+
+html.festive {
+	&.light-mode,
+	&.light {
+		--color-brand: #1f7a45;
+		--color-brand-highlight: rgba(31, 122, 69, 0.2);
+		--color-brand-shadow: rgba(31, 122, 69, 0.7);
+	}
+
+	&.dark-mode,
+	&.oled-mode {
+		--color-brand: #2f9e5b;
+		--color-brand-highlight: rgba(47, 158, 91, 0.25);
+		--color-brand-shadow: rgba(47, 158, 91, 0.7);
+	}
+}
+
+html.festive :is(.card, .universal-card, .card-shadow.rounded-2xl, .rounded-2xl.bg-bg-raised:has(> button.button-animation), .project-card-container, .home-card, .join-panel, .live-card):not(:is(.card, .universal-card, .card-shadow, .project-card-container, .home-card, .join-panel, .live-card) *) {
+	position: relative;
+
+	&::before,
+	&::after {
+		content: '';
+		position: absolute;
+		top: -2px;
+		left: 12px;
+		right: 12px;
+		z-index: 1;
+		height: 22px;
+		pointer-events: none;
+		background-repeat: round no-repeat;
+		background-size: 240px 22px;
+	}
+
+	&::before {
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='22'%3E%3Cpath d='M0 2Q13 8.75 26 1.5Q42 11.00 58 2.5Q69 7.85 80 1.2Q97.5 11.70 115 2.2Q126.5 8.90 138 1.6Q154 10.50 170 2.4Q183.5 8.35 197 1.3Q209 9.15 221 2Q230.5 8.00 240 2' fill='none' stroke='%236fa877' stroke-width='1.75'/%3E%3Cg transform='rotate(-6 13 5.25)'%3E%3Crect x='11' y='3.75' width='4' height='4' rx='.6' fill='%23c9ced6'/%3E%3Cpath d='M10 7.75C8.5 11.25 11.5 16.75 13 17.75C14.5 16.75 17.5 11.25 16 7.75Z' fill='%23e5484d'/%3E%3Cellipse cx='11.8' cy='10.75' rx='.8' ry='1.8' fill='%23fff' fill-opacity='.45'/%3E%3C/g%3E%3Cg transform='rotate(4 42 6.50)'%3E%3Crect x='40' y='5.00' width='4' height='4' rx='.6' fill='%23c9ced6'/%3E%3Cpath d='M39 9.00C37.5 12.50 40.5 18.00 42 19.00C43.5 18.00 46.5 12.50 45 9.00Z' fill='%232f9e5b'/%3E%3Cellipse cx='40.8' cy='12.00' rx='.8' ry='1.8' fill='%23fff' fill-opacity='.45'/%3E%3C/g%3E%3Cg transform='rotate(7 97.5 6.70)'%3E%3Crect x='95.5' y='5.20' width='4' height='4' rx='.6' fill='%23c9ced6'/%3E%3Cpath d='M94.5 9.20C93 12.70 96 18.20 97.5 19.20C99 18.20 102 12.70 100.5 9.20Z' fill='%23e5484d'/%3E%3Cellipse cx='96.3' cy='12.20' rx='.8' ry='1.8' fill='%23fff' fill-opacity='.45'/%3E%3C/g%3E%3Cg transform='rotate(3 154 6.25)'%3E%3Crect x='152' y='4.75' width='4' height='4' rx='.6' fill='%23c9ced6'/%3E%3Cpath d='M151 8.75C149.5 12.25 152.5 17.75 154 18.75C155.5 17.75 158.5 12.25 157 8.75Z' fill='%232f9e5b'/%3E%3Cellipse cx='152.8' cy='11.75' rx='.8' ry='1.8' fill='%23fff' fill-opacity='.45'/%3E%3C/g%3E%3Cg transform='rotate(-7 183.5 5.10)'%3E%3Crect x='181.5' y='3.60' width='4' height='4' rx='.6' fill='%23c9ced6'/%3E%3Cpath d='M180.5 7.60C179 11.10 182 16.60 183.5 17.60C185 16.60 188 11.10 186.5 7.60Z' fill='%23e5484d'/%3E%3Cellipse cx='182.3' cy='10.60' rx='.8' ry='1.8' fill='%23fff' fill-opacity='.45'/%3E%3C/g%3E%3Cg transform='rotate(-2 230.5 5.00)'%3E%3Crect x='228.5' y='3.50' width='4' height='4' rx='.6' fill='%23c9ced6'/%3E%3Cpath d='M227.5 7.50C226 11.00 229 16.50 230.5 17.50C232 16.50 235 11.00 233.5 7.50Z' fill='%232f9e5b'/%3E%3Cellipse cx='229.3' cy='10.50' rx='.8' ry='1.8' fill='%23fff' fill-opacity='.45'/%3E%3C/g%3E%3C/svg%3E");
+	}
+
+	&::after {
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='22'%3E%3Cg transform='rotate(-3 69 4.85)'%3E%3Crect x='67' y='3.35' width='4' height='4' rx='.6' fill='%23c9ced6'/%3E%3Cpath d='M66 7.35C64.5 10.85 67.5 16.35 69 17.35C70.5 16.35 73.5 10.85 72 7.35Z' fill='%23f2c14e'/%3E%3Cellipse cx='67.8' cy='10.35' rx='.8' ry='1.8' fill='%23fff' fill-opacity='.45'/%3E%3C/g%3E%3Cg transform='rotate(-5 126.5 5.40)'%3E%3Crect x='124.5' y='3.90' width='4' height='4' rx='.6' fill='%23c9ced6'/%3E%3Cpath d='M123.5 7.90C122 11.40 125 16.90 126.5 17.90C128 16.90 131 11.40 129.5 7.90Z' fill='%23f2c14e'/%3E%3Cellipse cx='125.3' cy='10.90' rx='.8' ry='1.8' fill='%23fff' fill-opacity='.45'/%3E%3C/g%3E%3Cg transform='rotate(5 209 5.40)'%3E%3Crect x='207' y='3.90' width='4' height='4' rx='.6' fill='%23c9ced6'/%3E%3Cpath d='M206 7.90C204.5 11.40 207.5 16.90 209 17.90C210.5 16.90 213.5 11.40 212 7.90Z' fill='%23f2c14e'/%3E%3Cellipse cx='207.8' cy='10.90' rx='.8' ry='1.8' fill='%23fff' fill-opacity='.45'/%3E%3C/g%3E%3C/svg%3E");
+		animation: festive-twinkle 2.4s ease-in-out infinite;
+	}
+}
+
+html.festive .modal-container > .modal-body {
+	overflow: visible;
+}
+
+html.festive .group\/input:is(:has(path[d^='m21 21-6-6']), :has(path[d^='M21 21L15 15']), :has(input[type='search']), :has(input[inputmode='search'])) {
+	position: relative;
+}
+
+html.festive .group\/input:is(:has(path[d^='m21 21-6-6']), :has(path[d^='M21 21L15 15']), :has(input[type='search']), :has(input[inputmode='search'])),
+html.festive .modal-container > .modal-body {
+	border-color: rgba(170, 205, 255, 0.35);
+
+	&::before,
+	&::after {
+		content: '';
+		position: absolute;
+		pointer-events: none;
+	}
+
+	&::before {
+		top: -11px;
+		left: 12px;
+		right: 12px;
+		z-index: 1;
+		height: 13px;
+		mask-image: linear-gradient(to right, transparent, #000 18px, #000 calc(100% - 18px), transparent);
+		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='13'%3E%3Cpath d='M0 6C6 6 10 6 18 6C26 6 30 3 40 3C50 3 54 7 64 7C70 7 74 5 82 5C92 5 96 8 104 8C112 8 118 2 130 2C142 2 146 6 156 6C164 6 170 4 180 5C188 6 194 6 200 6L200 10L150 10Q148 13 146 10L60 10Q59 12 58 10L0 10Z' fill='%23eef4ff'/%3E%3C/svg%3E");
+		background-repeat: round no-repeat;
+		background-size: 200px 13px;
+	}
+
+	&::after {
+		inset: -1px;
+		border-radius: inherit;
+		box-shadow: 0 -4px 0 0 #eef4ff;
+	}
+}
+
+html.festive
+	.accordion-content
+	.group\/input:is(:has(path[d^='m21 21-6-6']), :has(path[d^='M21 21L15 15']), :has(input[type='search']), :has(input[inputmode='search'])) {
+	margin-top: 14px;
+}
+
+html.festive .progress-bar {
+	background-color: #e5484d !important;
+	background-image: repeating-linear-gradient(-45deg, #e5484d 0 6px, #f4f8ff 6px 12px) !important;
+}
+
+html.festive [role='progressbar']:has(> .progress-bar) {
+	background: repeating-linear-gradient(
+		-45deg,
+		rgba(229, 72, 77, 0.35) 0 6px,
+		rgba(244, 248, 255, 0.2) 6px 12px
+	) !important;
+}
+
+html.festive .modrinth-loading-bar {
+	background: repeating-linear-gradient(-45deg, #e5484d 0 8px, #f4f8ff 8px 16px) !important;
+}
+
+html.festive .festive-snowcap {
+	position: relative;
+	border: 1px solid rgba(170, 205, 255, 0.35) !important;
+	border-radius: 14px !important;
+	box-shadow: none !important;
+
+	&::after {
+		content: '';
+		position: absolute;
+		inset: 0 -1px -1px;
+		border-radius: inherit;
+		box-shadow: 0 -4px 0 0 #eef4ff;
+		pointer-events: none;
+	}
+}
+
+.festive-snow-lumps {
+	display: none;
+}
+
+html.festive .festive-snow-lumps {
+	display: block;
+	position: absolute;
+	top: -11px;
+	left: 12px;
+	right: 12px;
+	z-index: 1;
+	height: 13px;
+	pointer-events: none;
+	mask-image: linear-gradient(to right, transparent, #000 18px, #000 calc(100% - 18px), transparent);
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='13'%3E%3Cpath d='M0 6C6 6 10 6 18 6C26 6 30 3 40 3C50 3 54 7 64 7C70 7 74 5 82 5C92 5 96 8 104 8C112 8 118 2 130 2C142 2 146 6 156 6C164 6 170 4 180 5C188 6 194 6 200 6L200 10L150 10Q148 13 146 10L60 10Q59 12 58 10L0 10Z' fill='%23eef4ff'/%3E%3C/svg%3E");
+	background-repeat: round no-repeat;
+	background-size: 200px 13px;
+}
+
+html.festive .main-header-strong {
+	background-image: linear-gradient(180deg, #8fdcae 0%, var(--color-brand) 60%);
+}
+
+@keyframes festive-twinkle {
+	50% {
+		opacity: 0.3;
+	}
+}
+
+@media (prefers-reduced-motion: reduce) {
+	html.festive :is(.card, .universal-card, .card-shadow.rounded-2xl, .rounded-2xl.bg-bg-raised:has(> button.button-animation), .project-card-container, .home-card, .join-panel, .live-card):not(:is(.card, .universal-card, .card-shadow, .project-card-container, .home-card, .join-panel, .live-card) *)::after {
+		animation: none;
+	}
 }
 </style>

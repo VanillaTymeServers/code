@@ -21,7 +21,7 @@
 								<div class="animate-strong">
 									<span>
 										<strong
-											v-for="[key, message] in Object.entries(contentTypeMessages)"
+											v-for="[key, message] in headlineWords"
 											:key="`landing-content-type-${key}`"
 											class="main-header-strong"
 										>
@@ -63,17 +63,27 @@
 					</div>
 
 					<div class="flex flex-wrap gap-3">
-						<ButtonLink type="colored" color="brand" size="xl" :href="DISCORD_URL" target="_blank">
+						<ButtonLink
+							type="colored"
+							color="brand"
+							size="xl"
+							:href="DISCORD_URL"
+							target="_blank"
+							class="festive-snowcap"
+						>
 							{{ formatMessage(messages.applyToJoin) }}
 							<RightArrowIcon aria-hidden="true" />
+							<span class="festive-snow-lumps" aria-hidden="true" />
 						</ButtonLink>
-						<ButtonLink size="xl" :href="LIVE_MAP_URL" target="_blank">
+						<ButtonLink size="xl" :href="LIVE_MAP_URL" target="_blank" class="festive-snowcap">
 							<EarthSearchIcon aria-hidden="true" />
 							{{ formatMessage(messages.liveMap) }}
+							<span class="festive-snow-lumps" aria-hidden="true" />
 						</ButtonLink>
-						<ButtonLink size="xl" to="/discover/shops">
+						<ButtonLink size="xl" to="/discover/shops" class="festive-snowcap">
 							<StoreIcon aria-hidden="true" />
 							{{ formatMessage(messages.shops) }}
+							<span class="festive-snow-lumps" aria-hidden="true" />
 						</ButtonLink>
 					</div>
 				</div>
@@ -137,13 +147,15 @@
 					</h2>
 					<p class="m-0 max-w-[36rem] text-lg">{{ formatMessage(messages.seasonDescription) }}</p>
 					<div class="flex flex-wrap gap-3">
-						<ButtonLink size="xl" :href="LIVE_MAP_URL" target="_blank">
+						<ButtonLink size="xl" :href="LIVE_MAP_URL" target="_blank" class="festive-snowcap">
 							<EarthSearchIcon aria-hidden="true" />
 							{{ formatMessage(messages.openLiveMap) }}
+							<span class="festive-snow-lumps" aria-hidden="true" />
 						</ButtonLink>
-						<ButtonLink size="xl" to="/downloads">
+						<ButtonLink size="xl" to="/downloads" class="festive-snowcap">
 							<MapArrowDownIcon aria-hidden="true" />
 							{{ formatMessage(messages.downloadMaps) }}
+							<span class="festive-snow-lumps" aria-hidden="true" />
 						</ButtonLink>
 					</div>
 				</div>
@@ -164,7 +176,7 @@
 						class="flex items-center gap-4 rounded-2xl border border-solid border-surface-5 bg-bg-raised p-4"
 					>
 						<div class="icon-tile">
-							<CrownIcon aria-hidden="true" />
+							<component :is="festive ? SnowflakeIcon : CrownIcon" aria-hidden="true" />
 						</div>
 						<div v-if="competition" class="flex min-w-0 flex-col">
 							<span class="eyebrow-muted">{{ formatMessage(messages.thisWeek) }}</span>
@@ -207,7 +219,8 @@
 					</span>
 					<div class="flex w-full max-w-[29rem] items-end justify-center gap-3">
 						<div v-for="step in podium" :key="step.place" class="flex min-w-0 flex-1 flex-col">
-							<CrownIcon
+							<component
+								:is="festive ? SnowflakeIcon : CrownIcon"
 								v-if="step.place === 1"
 								class="mx-auto mb-2 size-[26px] text-[#f2c14e]"
 								aria-hidden="true"
@@ -396,6 +409,7 @@ import {
 	RightArrowIcon,
 	ShieldCheckIcon,
 	ShoppingCartIcon,
+	SnowflakeIcon,
 	SquareCheckIcon,
 	StoreIcon,
 } from '@modrinth/assets'
@@ -414,6 +428,7 @@ import { useQuery } from '@tanstack/vue-query'
 import mapPreviewImage from '~/assets/images/home/map-preview.webp'
 import spawnImage from '~/assets/images/home/spawn.webp'
 import PlayerHead from '~/components/ui/PlayerHead.vue'
+import { useFestive } from '~/composables/festive'
 import { fetchCurrentSeasonShops } from '~/composables/queries/season'
 import { storeQueryOptions } from '~/composables/queries/store'
 import { DISCORD_URL, LIVE_MAP_URL, SEASON, SERVER_ADDRESS } from '~/helpers/homepage'
@@ -423,6 +438,7 @@ import type { Competition, LiveCompetition } from '~/server/utils/competitions'
 
 const { formatMessage } = useVIntl()
 const client = injectModrinthClient()
+const { enabled: festive } = useFestive()
 
 useHead({
 	link: [{ rel: 'preload', as: 'image', href: spawnImage, fetchpriority: 'high' }],
@@ -872,6 +888,20 @@ const contentTypeMessages = defineMessages({
 	},
 })
 
+const festiveMessages = defineMessages({
+	giftGivers: {
+		id: 'landing.heading.a-minecraft-server-for.gift-givers',
+		defaultMessage: 'gift-givers',
+	},
+})
+
+/** During the holidays "dreamers" becomes "gift-givers", keeping the word count the slide animation expects. */
+const headlineWords = computed(() =>
+	Object.entries(contentTypeMessages).map(([key, message]) =>
+		festive.value && key === 'dreamers' ? [key, festiveMessages.giftGivers] : [key, message],
+	),
+)
+
 const reasons = [
 	{
 		icon: PickaxeIcon,
@@ -1127,5 +1157,4 @@ const joinSteps = [
 	color: #3a1f0b;
 	background: #c27a43;
 	border-color: #e09b62;
-}
-</style>
+}</style>

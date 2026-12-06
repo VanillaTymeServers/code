@@ -11,6 +11,22 @@ export type VersionEntry = {
 
 const VERSIONS: VersionEntry[] = [
 	{
+		date: `2026-12-06T17:00:00Z`,
+		product: 'web',
+		body: `## Christmas on the website
+The site is dressed up for the holidays until Three Kings Day (January 6).
+- Snow falls in the background. Click a snowflake to pop it.
+- Snow slowly piles up at the bottom of the screen. Scroll to shake it off.
+- Christmas lights hang on cards, filters and rule sections.
+- Search bars, buttons and pop-ups are capped with snow.
+- Store progress bars are candy canes, and the site is evergreen for the season.
+- A snowflake takes the crown on the competition podium.
+- Not feeling festive? Switch the decorations off with the snowflake toggle in the footer.
+
+### Fixes
+- The store page no longer fails to load when nobody has made a purchase yet this month.`,
+	},
+	{
 		date: `2026-11-15T17:00:00Z`,
 		product: 'web',
 		body: `## Weekly competitions

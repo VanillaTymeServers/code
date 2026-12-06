@@ -2,7 +2,12 @@
 	<div class="competition-results">
 		<div class="podium" :class="{ 'podium--large': large }">
 			<div v-for="step in podium" :key="step.place" class="podium-step">
-				<CrownIcon v-if="step.place === 1" class="podium-crown" aria-hidden="true" />
+				<component
+					:is="festive ? SnowflakeIcon : CrownIcon"
+					v-if="step.place === 1"
+					class="podium-crown"
+					aria-hidden="true"
+				/>
 				<span class="podium-name">{{ step.result?.username ?? '—' }}</span>
 				<img
 					v-if="step.result && !failedSkins.has(step.result.username)"
@@ -41,10 +46,11 @@
 </template>
 
 <script setup lang="ts">
-import { CrownIcon } from '@modrinth/assets'
+import { CrownIcon, SnowflakeIcon } from '@modrinth/assets'
 import { defineMessages, useVIntl } from '@modrinth/ui'
 
 import PlayerHead from '~/components/ui/PlayerHead.vue'
+import { useFestive } from '~/composables/festive'
 import type { Competition } from '~/server/utils/competitions'
 
 const props = defineProps<{
@@ -54,6 +60,7 @@ const props = defineProps<{
 }>()
 
 const { formatMessage } = useVIntl()
+const { enabled: festive } = useFestive()
 const scoreFormat = new Intl.NumberFormat('en-US')
 
 /** Names whose skin render failed (e.g. a typo in the old spreadsheet), so the podium shows just the name. */
