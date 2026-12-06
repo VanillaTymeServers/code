@@ -1,0 +1,34 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n        SELECT r.id, r.created, COALESCE(m.name, u.username) AS name\n        FROM reports r\n        LEFT JOIN mods m ON m.id = r.mod_id\n        LEFT JOIN users u ON u.id = r.user_id\n        WHERE r.created > $1 AND NOT r.closed\n        ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "id",
+        "type_info": "Int8"
+      },
+      {
+        "ordinal": 1,
+        "name": "created",
+        "type_info": "Timestamptz"
+      },
+      {
+        "ordinal": 2,
+        "name": "name",
+        "type_info": "Varchar"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Timestamptz"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      null
+    ]
+  },
+  "hash": "f292ccd5c52d7ab7b504149d4cce99687cb2cc81ac777ef71cccb7d11494291c"
+}

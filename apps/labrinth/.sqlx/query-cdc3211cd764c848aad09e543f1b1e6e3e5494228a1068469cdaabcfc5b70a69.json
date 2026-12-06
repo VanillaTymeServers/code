@@ -1,0 +1,41 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n        SELECT tm.id, tm.created, m.id AS shop_id, m.name\n        FROM threads_messages tm\n        INNER JOIN threads t ON t.id = tm.thread_id\n        INNER JOIN mods m ON m.id = t.mod_id\n        INNER JOIN users u ON u.id = tm.author_id\n        WHERE tm.created > $1\n          AND tm.body ->> 'type' = 'text'\n          AND u.role <> ALL($2)\n        ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "id",
+        "type_info": "Int8"
+      },
+      {
+        "ordinal": 1,
+        "name": "created",
+        "type_info": "Timestamptz"
+      },
+      {
+        "ordinal": 2,
+        "name": "shop_id",
+        "type_info": "Int8"
+      },
+      {
+        "ordinal": 3,
+        "name": "name",
+        "type_info": "Varchar"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "Timestamptz",
+        "TextArray"
+      ]
+    },
+    "nullable": [
+      false,
+      false,
+      false,
+      false
+    ]
+  },
+  "hash": "cdc3211cd764c848aad09e543f1b1e6e3e5494228a1068469cdaabcfc5b70a69"
+}

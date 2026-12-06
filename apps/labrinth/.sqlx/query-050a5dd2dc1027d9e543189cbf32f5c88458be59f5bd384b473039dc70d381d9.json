@@ -1,0 +1,23 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n        SELECT minecraft_uuid AS \"minecraft_uuid!\"\n        FROM users\n        WHERE minecraft_uuid = ANY($1) AND role = ANY($2)\n        ",
+  "describe": {
+    "columns": [
+      {
+        "ordinal": 0,
+        "name": "minecraft_uuid!",
+        "type_info": "Uuid"
+      }
+    ],
+    "parameters": {
+      "Left": [
+        "UuidArray",
+        "TextArray"
+      ]
+    },
+    "nullable": [
+      true
+    ]
+  },
+  "hash": "050a5dd2dc1027d9e543189cbf32f5c88458be59f5bd384b473039dc70d381d9"
+}
