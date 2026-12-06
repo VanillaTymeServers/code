@@ -1006,7 +1006,7 @@ const messages = defineMessages({
 	},
 	gameplayNoHacks: {
 		id: 'rules.main.gameplay.no-hacks',
-		defaultMessage: 'No fly hacks, speed hacks, PvP hacks, free camera.',
+		defaultMessage: 'No fly hacks, speed hacks or PvP hacks.',
 	},
 	gameplaySeedPrivate: {
 		id: 'rules.main.gameplay.seed-private',

@@ -4944,7 +4944,7 @@
     "message": "No griefing — damaging anything that isn't yours."
   },
   "rules.main.gameplay.no-hacks": {
-    "message": "No fly hacks, speed hacks, PvP hacks, free camera."
+    "message": "No fly hacks, speed hacks or PvP hacks."
   },
   "rules.main.gameplay.no-lagging": {
     "message": "No intentional lagging or crashing the server."
